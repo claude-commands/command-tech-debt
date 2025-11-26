@@ -12,12 +12,14 @@ Analyze the current directory for technical debt indicators.
 **Usage:** `/tech-debt [target]`
 
 **Examples:**
+
 - `/tech-debt` - Analyze current directory
 - `/tech-debt src/` - Analyze specific directory
 - `/tech-debt src/auth/login.ts` - Analyze specific file
 - `/tech-debt --full` - Comprehensive analysis (slower)
 
 **Workflow:**
+
 1. Scan for complexity hotspots (long functions, deep nesting)
 2. Detect code duplication patterns
 3. Identify large files and god classes

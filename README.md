@@ -14,7 +14,7 @@ ln -s <clone-path>/command-tech-debt/tech-debt.md ~/.claude/commands/tech-debt.m
 
 ## Usage
 
-```
+```text
 /tech-debt                   # Analyze current directory
 /tech-debt src/              # Analyze specific directory
 /tech-debt src/auth/login.ts # Analyze specific file
